@@ -1,3 +1,4 @@
 Welcome to the kagami wiki!
 
-[Architecture](Architecture)
+## Table of contents
+- [Architecture](Architecture)
