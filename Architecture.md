@@ -1,5 +1,3 @@
-# Architecture
-
 > Note: Initial Draft
 
 ## 1. Tauri Frontend
